@@ -9,12 +9,12 @@ const email = 'donaldleeqs[at]gmail.com';
     {Astro.site?.hostname === 'blog.dlqs.xyz' && <a href="/rss.xml" data-astro-reload>RSS</a>}
     <span class="email">{email}</span>
   </nav>
-  <p class="credit">
+  {Astro.site?.hostname !== 'blog.dlqs.xyz' && <p class="credit">
     Site design inspired by
     <a href="https://emilkowal.ski/" target="_blank" rel="noopener noreferrer"
       >Emil Kowalski</a
     >.
-  </p>
+  </p>}
 </footer>
 
 <style>
