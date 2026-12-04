@@ -13,13 +13,13 @@ interface Props {
 
 const {
   title,
-  description = 'Donald Lee — software engineer.',
+  description = 'Donald Lee - software engineer.',
   isHome = false,
 } = Astro.props;
 
 const siteName = 'Donald Lee';
 const homeLabel = Astro.site?.hostname === 'blog.dlqs.xyz' ? 'Blog' : siteName;
-const fullTitle = title ? `${title} — ${siteName}` : siteName;
+const fullTitle = title ? `${title} - ${siteName}` : siteName;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 ---
 
@@ -72,7 +72,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 
     <!-- GoatCounter analytics. count.js auto-counts the initial pageview; for
          Astro View Transitions we count each client-side navigation via
-         astro:after-swap (fires on nav, not initial load) — so no under- or
+         astro:after-swap (fires on nav, not initial load) - so no under- or
          double-counting. -->
     <script is:inline data-goatcounter="https://dlqs.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
     <script is:inline>

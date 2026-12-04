@@ -1,5 +1,5 @@
 ---
-title: 'FRR Lua Hook System — GSoC 2021'
+title: 'FRR Lua Hook System - GSoC 2021'
 description: 'What I built for FRRouting during Google Summer of Code 2021: a function-based Lua hook system, and the autotools rabbit holes along the way.'
 pubDate: 2021-08-23
 ---
@@ -43,13 +43,13 @@ went nowhere. I tried:
 ### [Refactor decoder for Lua hook system #9012](https://github.com/FRRouting/frr/pull/9012) (not merged)
 
 We have what I thought was a pretty neat way to reduce the number of no-op code required.
-(It's a long story — more in the PR description.) Unfortunately, until Clang supports nested
+(It's a long story - more in the PR description.) Unfortunately, until Clang supports nested
 functions, this will probably not be merged. It's so neat, it's a pity :(
 
 ### [lib: lua: consecutive script calls #9348](https://github.com/FRRouting/frr/pull/9348) (merged)
 
 Made Lua script calls consecutive. So multiple Lua script calls require only one Lua load.
-This will probably be useful for script calls in loops. Still might be slow overall — but
+This will probably be useful for script calls in loops. Still might be slow overall - but
 we have to benchmark to be sure.
 
 ### [zebra: rib_process_dplaneresults hook call #9440](https://github.com/FRRouting/frr/pull/9440) (merged)
@@ -101,7 +101,7 @@ pretty long, on average about 1.5–2 weeks. I had to ping a few times for a rev
 It was really hard working with GNU Autotools, and m4 too.
 It took me a really long time to just understand what the [ax_lua](http://git.savannah.gnu.org/gitweb/?p=autoconf-archive.git;a=blob_plain;f=m4/ax_lua.m4) macro was doing, and even longer
 to make some change to the build process.
-However, evidently it *is* quite portable, perhaps its only redeeming feature — I'm sure there are other
+However, evidently it *is* quite portable, perhaps its only redeeming feature - I'm sure there are other
 things it does well, but I can't currently see any.
 
 ### Compile errors

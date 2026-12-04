@@ -37,11 +37,11 @@
   --measure: 40rem; /* ~640px reading column */
   --gutter: 1.5rem;
 
-  /* Motion — strong custom curves (see emil-design-eng). Never `ease-in`. */
+  /* Motion - strong custom curves (see emil-design-eng). Never `ease-in`. */
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
 
-  /* Light theme (default) — warm paper/beige, not cold white */
+  /* Light theme (default) - warm paper/beige, not cold white */
   --bg: #faf7f0;
   --fg: #1a1a1a;
   --fg-muted: #6b6b6b;
