@@ -1,15 +1,17 @@
 ---
-title: "Book Review: Confessions"
+title: "Book Review: Confessions by Augustine"
 pubDate: 2026-12-05
 description: ''
 draft: false
 ---
 
-I'm not Catholic, but for a large portion of my life, I was surrounded by Catholics and Catholic influences. When I was a kid I even attended cell group for a couple of years. Even though it didn't stick - I never really bought into the core theological concepts - that experience made me think. Why were all these other people religious? What truths were they seeing, that I wasn't? Throughout the years I've never really found a satisfactory answer to these questions. And so recently, in the spirit of soul searching, I decided to pick up perhaps what's considered a more foundational, rigorous Catholic text.
+I'm not Catholic, but for a large portion of my life, I was surrounded by Catholics and Catholic influences. When I was a kid I even attended cell group for a couple of years. Even though I never really bought into the core theological concepts - they didn't stick - that experience made me think. 
 
--
+Why were all these other people religious? What truths were they seeing, that I wasn't? Throughout the years I've never really found a satisfactory answer to these questions. And so recently, in the spirit of soul searching, I decided to pick up perhaps what's considered a more foundational, rigorous Catholic text.
 
-_Confessions_ is not an easy nor exciting read. It's basically somebody else's diary, addressed directly to God, recounting thirty odd years of trials and tribulations across 300 pages, which is the kind of thing only people with the right amount of patience will enjoy. (If you also keep a diary, chances are this is you.)
+---
+
+_Confessions_ is not an easy nor exciting read. It's basically somebody else's personal, book length prayer addressed directly to God, recounting thirty odd years of trials and tribulations across 300 pages, which is the kind of thing only people with the right amount of patience will enjoy. (If you also keep a diary, chances are this is you.)
 
 Assuming you're committed, you now have to deal with the arcane, Ye Olde English type phrasing. It's not impossible, but I found myself having to read many sentences twice, thrice over.
 
@@ -23,9 +25,9 @@ Book IV x(15)
 
 This is from the Chadwick translation that I have, which some say is a harder read than the Boulding one. But I personally think that the archaicness of it all lends to the _transcendental_ feel of the text, which I quite appreciated, even as a non believer. As Luke Burgis puts it: [religion needs more _otherworldliness_](https://conversationswithtyler.com/episodes/luke-burgis/#:~:text=world%2E-,You,does).
 
--
+---
 
-Augustine is born in 354 AD, in Thagaste. He has a fairly typical youth; there are some hijinks here and there (more on this later), but young Augustine is smart and capable, so he grows up and quickly rises through the ranks of Roman society to become a professor of rhetoric. 
+Augustine is born in 354 AD, in Thagaste. He lives a fairly typical youth; there are some hijinks here and there (more on this later), but young Augustine is smart and capable, so he grows up and quickly rises through the ranks of Roman society to become a professor of rhetoric. 
 
 After that he moves around a bit. He shuttles between Carthage and Rome. Rhetoricizing, teaching, schmoozing, converting - not to Catholicism, but Manichaeism (also more on this later). Two of his best friends, Alypius and Nebridius join him on the journey. Finally, Augustine meets Ambrose, Bishop of Milan, a man whose eloquence so absolutely blows his socks off, resulting in his final conversion to Catholicism.
 
@@ -37,7 +39,7 @@ Augustine's mother, Monica, is another interesting character, and the one for wh
 
 So what was Augustine doing all these years? He joined Manichaeism, a now-forgetten religion that thought that the universe was a fight between light and dark. It's amusing to see that even he in 400 debunked things like astrology and eventually left Manichaeism due to its lack of intellectual rigour. 
 
--
+---
 
 ![La Conversion de saint Augustin](/images/confessions.png)
 Fra Angelico. _La Conversion de saint Augustin_ (_Conversion of Saint Augustine_), c. 1430–1435  
@@ -49,6 +51,6 @@ The last thing I found touching about Confessions is the closeness of his friend
 
 I think that this is the most learnable part for me, having spiritually close friends as interlocutors who can provide valuable advice at the right time.
 
--
+---
 
 I would recommend this book IF you have the patience. I found Augustine's journey interesting. You don't have to be a Catholic to appreciate his journey.
