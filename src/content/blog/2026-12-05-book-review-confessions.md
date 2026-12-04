@@ -38,11 +38,12 @@ Augustine's mother, Monica, is another interesting character, and the one for wh
 So what was Augustine doing all these years? He joined Manichaeism, a now-forgetten religion that thought that the universe was a fight between light and dark. It's amusing to see that even he in 400 debunked things like astrology and eventually left Manichaeism due to its lack of intellectual rigour. 
 
 ---
-![La Conversion de saint Augustin](/images/confessions.png)
-
-<figcaption>
-  Fra Angelico, <em>La Conversion de saint Augustin</em> (The Conversion of Saint Augustine), c. 1430–1435. Tempera on wood panel.
-</figcaption>
+<figure>
+  <img src="/images/confessions.png" alt="La Conversion de saint Augustin" loading="lazy" />
+  <figcaption>
+    Fra Angelico, <em>La Conversion de saint Augustin</em> (The Conversion of Saint Augustine), c. 1430–1435. Tempera on wood panel.
+  </figcaption>
+</figure>
 
 Most copies of _Confessions_ show Augustine sitting in a garden, crying under a fig tree, with Alypius is standing behind him.
 

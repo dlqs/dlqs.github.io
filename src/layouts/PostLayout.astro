@@ -91,6 +91,20 @@ const fmt = (d: Date) =>
       height: auto;
       border-radius: 10px;
     }
+    .prose :global(figure) {
+      margin: 1.5rem 0;
+    }
+    .prose :global(figure > img) {
+      display: block;
+      margin-inline: auto;
+    }
+    .prose :global(figcaption) {
+      margin-top: 0.65rem;
+      color: var(--fg-muted);
+      font-size: 0.85rem;
+      line-height: 1.5;
+      text-align: center;
+    }
     .prose :global(del) {
       color: var(--fg-faint);
     }
