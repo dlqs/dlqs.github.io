@@ -4,7 +4,8 @@ import type { APIRoute } from 'astro';
 import MarkdownIt from 'markdown-it';
 import sanitizeHtml from 'sanitize-html';
 
-const parser = new MarkdownIt();
+// Render inline HTML so the sanitizer can retain figures and captions.
+const parser = new MarkdownIt({ html: true });
 
 export const GET: APIRoute = async ({ site }) => {
   const posts = (await getCollection('blog', ({ data }) => !data.draft))
