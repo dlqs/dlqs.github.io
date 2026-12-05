@@ -5,6 +5,13 @@ description: ''
 draft: false
 ---
 
+<figure>
+  <img src="/images/triumph_augustine" alt="The Triumph of Saint Augustine" loading="lazy" />
+  <figcaption>
+    <em>The Triumph of Saint Augustine</em> by Claudio Coello, 1664. Oil on canvas.
+  </figcaption>
+</figure>
+
 I'm not Catholic, but for a large portion of my life, I was surrounded by Catholics and Catholic influences. 
 
 When I was a kid I even attended cell group for a couple of years. Even though I never converted - I never believed in the core theology - that experience made me wonder. Why were all these other people religious? What truths were they seeing that I wasn't? Throughout the years I've never really found a satisfactory answer to these questions. 
