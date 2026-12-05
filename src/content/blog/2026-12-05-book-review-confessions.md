@@ -5,13 +5,6 @@ description: ''
 draft: false
 ---
 
-<figure>
-  <img src="/images/triumph_augustine.jpg" alt="The Triumph of Saint Augustine" width="444" height="594" loading="lazy" />
-  <figcaption>
-    <em>The Triumph of Saint Augustine</em> by Claudio Coello, 1664. Oil on canvas.
-  </figcaption>
-</figure>
-
 I'm not Catholic, but for a large portion of my life, I was surrounded by Catholics and Catholic influences. 
 
 When I was a kid I even attended cell group for a couple of years. Even though I never converted - I never believed in the core theology - that experience made me wonder. Why were all these other people religious? What truths were they seeing that I wasn't? Throughout the years I've never really found a satisfactory answer to these questions. 
@@ -38,6 +31,13 @@ Assuming you're committed, you now have to deal with the arcane, Ye Olde English
 </figure>
 
 This is from the Chadwick translation that I have, which some say is a harder read than the Boulding one. But I personally think that the archaicness of it all lends to the _transcendental_ feel of the text, which I quite appreciated, even as a non believer. As Luke Burgis puts it: [religion needs more _otherworldliness_](https://conversationswithtyler.com/episodes/luke-burgis/#:~:text=world%2E-,You,does).
+
+<figure>
+  <img src="/images/triumph_augustine.jpg" alt="The Triumph of Saint Augustine" width="444" height="594" loading="lazy" />
+  <figcaption>
+    <em>The Triumph of Saint Augustine</em> by Claudio Coello, 1664. Oil on canvas.
+  </figcaption>
+</figure>
 
 ---
 Augustine is born in 354 AD, in Thagaste. He lives a fairly typical youth; there are some hijinks here and there (more on this later), but young Augustine is smart and capable, so he grows up and quickly rises through the ranks of Roman society to become a professor of rhetoric. 
