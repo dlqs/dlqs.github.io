@@ -5,12 +5,14 @@ description: ''
 draft: false
 ---
 
-I'm not Catholic, but for a large portion of my life, I was surrounded by Catholics and Catholic influences. When I was a kid I even attended cell group for a couple of years. Even though I never really bought into the core theological concepts - they didn't stick - that experience made me think. 
+I'm not Catholic, but for a large portion of my life, I was surrounded by Catholics and Catholic influences. 
 
-Why were all these other people religious? What truths were they seeing, that I wasn't? Throughout the years I've never really found a satisfactory answer to these questions. And so recently, in the spirit of soul searching, I decided to pick up perhaps what's considered a more foundational, rigorous Catholic text.
+When I was a kid I even attended cell group for a couple of years. Even though I never converted - I never believed in the core theology - that experience made me wonder. Why were all these other people religious? What truths were they seeing that I wasn't? Throughout the years I've never really found a satisfactory answer to these questions. 
+
+After a long break, I recently restarted the process of soul searching, and through poking around online, I decided to pick up one of the foundational texts of Western Christianity.
 
 ---
-_Confessions_ is not an easy nor exciting read. It's basically somebody else's personal, book length prayer addressed directly to God, recounting thirty odd years of trials and tribulations across 300 pages, which is the kind of thing only people with the right amount of patience will enjoy. (If you also keep a diary, chances are this is you.)
+_Confessions_ is not an easy or exciting read. It's basically somebody else's personal, book length prayer addressed directly to God, recounting thirty odd years of trials and tribulations across 300 pages, which is the kind of thing only people with the right amount of patience will enjoy. (If you also keep a diary, chances are this is you.)
 
 Assuming you're committed, you now have to deal with the arcane, Ye Olde English type phrasing. It's not impossible, but I found myself having to read many sentences twice, thrice over.
 
@@ -47,7 +49,7 @@ So what was Augustine doing all these years? He joined Manichaeism, a now-forget
 <figure>
   <img src="/images/confessions.png" alt="La Conversion de saint Augustin" loading="lazy" />
   <figcaption>
-    Fra Angelico, <em>La Conversion de saint Augustin</em> (The Conversion of Saint Augustine), c. 1430–1435. Tempera on wood panel.
+    <em>La Conversion de saint Augustin</em> (The Conversion of Saint Augustine) by Fra Angelico, c. 1430–1435. Tempera on wood panel.
   </figcaption>
 </figure>
 
