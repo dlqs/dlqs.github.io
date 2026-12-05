@@ -6,7 +6,7 @@ draft: false
 ---
 
 <figure>
-  <img src="/images/triumph_augustine" alt="The Triumph of Saint Augustine" loading="lazy" />
+  <img src="/images/triumph_augustine.jpg" alt="The Triumph of Saint Augustine" loading="lazy" />
   <figcaption>
     <em>The Triumph of Saint Augustine</em> by Claudio Coello, 1664. Oil on canvas.
   </figcaption>
