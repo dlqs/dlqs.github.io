@@ -105,6 +105,15 @@ const fmt = (d: Date) =>
       line-height: 1.5;
       text-align: center;
     }
+    .prose :global(.quote > blockquote),
+    .prose :global(.quote > blockquote > :last-child) {
+      margin-bottom: 0;
+    }
+    .prose :global(.quote > figcaption) {
+      padding-inline-start: calc(1.1rem + 2px);
+      text-align: start;
+      font-style: italic;
+    }
     .prose :global(del) {
       color: var(--fg-faint);
     }

@@ -14,13 +14,19 @@ _Confessions_ is not an easy nor exciting read. It's basically somebody else's p
 
 Assuming you're committed, you now have to deal with the arcane, Ye Olde English type phrasing. It's not impossible, but I found myself having to read many sentences twice, thrice over.
 
-> How far are you removed from those fantasies of mine, fantasies of physical entities which have no existence! We have more reliable knowledge in our images of bodies which really exist and the bodies are more certain than the images.
+<figure class="quote">
+  <blockquote>
+    <p>How far are you removed from those fantasies of mine, fantasies of physical entities which have no existence! We have more reliable knowledge in our images of bodies which really exist and the bodies are more certain than the images.</p>
+  </blockquote>
+  <figcaption>Book III vi(10)</figcaption>
+</figure>
 
-Book III vi(10)
-
-> For wherever the human soul turns itself, other than to you, it is fixed in sorrows, even if it is fixed upon beautiful things external to you and external to itself, which would nevertheless be nothing if they did not have their being from you.
-
-Book IV x(15)
+<figure class="quote">
+  <blockquote>
+    <p>For wherever the human soul turns itself, other than to you, it is fixed in sorrows, even if it is fixed upon beautiful things external to you and external to itself, which would nevertheless be nothing if they did not have their being from you.</p>
+  </blockquote>
+  <figcaption>Book IV x(15)</figcaption>
+</figure>
 
 This is from the Chadwick translation that I have, which some say is a harder read than the Boulding one. But I personally think that the archaicness of it all lends to the _transcendental_ feel of the text, which I quite appreciated, even as a non believer. As Luke Burgis puts it: [religion needs more _otherworldliness_](https://conversationswithtyler.com/episodes/luke-burgis/#:~:text=world%2E-,You,does).
 
