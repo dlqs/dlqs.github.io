@@ -5,7 +5,7 @@ description: ''
 draft: false
 ---
 
-<figure>
+<figure class="coello-figure">
   <img src="/images/triumph_augustine.jpg" alt="The Triumph of Saint Augustine" loading="lazy" />
   <figcaption>
     <em>The Triumph of Saint Augustine</em> by Claudio Coello, 1664. Oil on canvas.

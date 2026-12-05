@@ -98,6 +98,9 @@ const fmt = (d: Date) =>
       display: block;
       margin-inline: auto;
     }
+    .prose :global(.coello-figure > :is(img, .image-zoom)) {
+      max-width: 50%;
+    }
     .prose :global(figcaption) {
       margin-top: 0.65rem;
       color: var(--fg-muted);
