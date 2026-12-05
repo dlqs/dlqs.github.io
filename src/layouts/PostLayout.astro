@@ -94,6 +94,9 @@ const fmt = (d: Date) =>
     .prose :global(figure) {
       margin: 1.5rem 0;
     }
+    .prose :global(.wide-figure) {
+      margin-inline: max(-15%, calc((100% - 100vw) / 2 + var(--gutter)));
+    }
     .prose :global(figure > img) {
       display: block;
       margin-inline: auto;

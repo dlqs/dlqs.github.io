@@ -78,7 +78,7 @@ So what was Augustine up to before? He joined Manichaeism, a now-forgetten relig
 
 Many depictions of Augustine show him sitting in a garden, in Milan, crying under a fig tree. This is him at the pivotal moment of his conversion. Alypius, his friend, stands behind.
 
-<figure>
+<figure class="wide-figure">
   <img src="/images/la_conversion_augustine.png" alt="La Conversion de saint Augustin" loading="lazy" />
   <figcaption>
     <em>La Conversion de saint Augustin</em> (The Conversion of Saint Augustine) by Fra Angelico, c. 1430–1435. Tempera on wood panel.
