@@ -57,7 +57,17 @@ But Augustine isn't like that. For instance, as a teenager, he gets up to typica
   <figcaption>Book VI xv(25)</figcaption>
 </figure>
 
-Augustine's mother, Monica, is another interesting character, and the one for whom I feel the worst for. Monica is the only consistent Catholic from the start of Augustine's life to the end of hers, something not matched by either her son or her philandering husband, Patricius. She endures a painful, frequently sad thirty year period waiting for Augustine to convert, and when he finally does (thank god), she dies almost immediately after. Augustine was close with Monica; he does not take her death well. 
+Augustine's mother, Monica, is another interesting character, and the one I feel most sorry for. Monica is a devout Catholic throughout her life, as opposed to Augustine himself or her philandering husband, Patricius. She spends years praying for Augustine to convert, weeping over his spiritual condition, at one point pestering a bishop for help until he basically tells her to fuck off. When Augustine lies to her and secretly sails off to Rome, she makes the trecherous across the Mediterranean herself, eventually catching up to him in Milan.
+
+When he finally converts (thank god), she dies almost immediately after. Augustine was very close with his mother; I cried at his account of her death.
+
+<figure class="quote">
+  <blockquote>
+    <p>... my soul was wounded, and my life as it were torn to pieces, since my life and hers had become a single thing.</p>
+  </blockquote>
+  <figcaption>Book IX xii(30)</figcaption>
+</figure>
+
 
 So what was Augustine doing all these years? He joined Manichaeism, a now-forgetten religion that thought that the universe was a fight between light and dark. It's amusing to see that even he in 400 debunked things like astrology and eventually left Manichaeism due to its lack of intellectual rigour. 
 
