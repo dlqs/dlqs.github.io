@@ -50,6 +50,13 @@ There were a couple of things that struck me about Augustine, but most of all, j
 
 But Augustine isn't like that. For instance, as a teenager, he gets up to typical teenager things, like stealing pears, chasing girls, and having sex (gasp). He later settles into a decades long situationship with a woman that he never marries, or even names, with whom he has a child, Adeodatus. Eventually he _does_ get engaged, but his fiancee is too young to marry - she's ten, legal is twelve, that's ancient Rome for you - but he can't wait two years without sex so he finds himself another lover. 
 
+<figure class="quote">
+  <blockquote>
+    <p>I was to get the girl I had proposed to only at the end of two years. As I was not a lover of marriage but a slace of lust, I procured another woman, not of course as wife.</p>
+  </blockquote>
+  <figcaption>Book VI xv(25)</figcaption>
+</figure>
+
 Augustine's mother, Monica, is another interesting character, and the one for whom I feel the worst for. Monica is the only consistent Catholic from the start of Augustine's life to the end of hers, something not matched by either her son or her philandering husband, Patricius. She endures a painful, frequently sad thirty year period waiting for Augustine to convert, and when he finally does (thank god), she dies almost immediately after. Augustine was close with Monica; he does not take her death well. 
 
 So what was Augustine doing all these years? He joined Manichaeism, a now-forgetten religion that thought that the universe was a fight between light and dark. It's amusing to see that even he in 400 debunked things like astrology and eventually left Manichaeism due to its lack of intellectual rigour. 
