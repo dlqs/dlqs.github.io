@@ -1,15 +1,15 @@
 ---
 // Email is rendered as obfuscated plain text (no mailto) to avoid scrapers.
 const email = 'donaldleeqs[at]gmail.com';
+const isBlog = Astro.site?.hostname === 'blog.dlqs.xyz';
 ---
 
 <footer class="footer">
-  <nav class="links" aria-label="Links">
-    <a href="https://github.com/dlqs">GitHub</a>
-    {Astro.site?.hostname === 'blog.dlqs.xyz' && <a href="/rss.xml" data-astro-reload>RSS</a>}
+  <div class="links">
+    {!isBlog && <a href="https://github.com/dlqs">GitHub</a>}
     <span class="email">{email}</span>
-  </nav>
-  {Astro.site?.hostname !== 'blog.dlqs.xyz' && <p class="credit">
+  </div>
+  {!isBlog && <p class="credit">
     Site design inspired by
     <a href="https://emilkowal.ski/" target="_blank" rel="noopener noreferrer"
       >Emil Kowalski</a
