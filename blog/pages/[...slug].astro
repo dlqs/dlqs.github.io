@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import PostLayout from '../../src/layouts/PostLayout.astro';
+import ImageViewer from '../../src/components/ImageViewer.astro';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => !data.draft);
@@ -12,5 +13,7 @@ const { Content } = await render(post);
 ---
 
 <PostLayout post={post}>
-  <Content />
+  <ImageViewer>
+    <Content />
+  </ImageViewer>
 </PostLayout>
