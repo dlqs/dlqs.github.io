@@ -61,6 +61,7 @@
 :root[data-site='blog'] {
   --text-size: 1.125rem;
   --font-text: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --measure: 45rem;
 }
 
 :root[data-theme='dark'] {
