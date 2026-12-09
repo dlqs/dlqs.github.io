@@ -5,7 +5,7 @@ description: ''
 draft: false
 ---
 
-Earlier this year there was some Twitter discourse about _introspection_.
+Earlier this year I came across some Twitter discourse about _introspection_.
 
 <figure>
   <img src="/images/introspection1.png" alt="Tweet" width="533" height="165" loading="lazy" />
@@ -14,8 +14,9 @@ Earlier this year there was some Twitter discourse about _introspection_.
   </figcaption>
 </figure>
 
+I generally pay a lot of attention to discussions involving meta thought processes. So when I saw this comment about introspection, I couldn't stop thinking about it. 
 
-I find myself returning to this particular opinion every now and then. Keeping a journal is an exercise in deliberate introspection. It is the process of going back through your day, thinking about what happened, why it happened, and writing about it. So as a person who does this a lot - my 2026 journal stands at 65K words, the length of a short novel - I can certainly see how it can paralyze action.
+I journal nearly every day. Keeping a journal is an exercise in deliberate introspection. It is the process of going back through your day, thinking about what happened, why it happened, and writing about it. So as a person who does this a lot - my 2026 journal stands at 65K words, the length of a short novel - I can certainly see how it can paralyze action.
 
 Perhaps one reason that this happens is because quality of thought = thinking power x thinking time. I don't have much thinking power, so to keep quality constant, I need a lot of thinking time. But thinking time isn't free; it comes at the cost of doing things.
 
