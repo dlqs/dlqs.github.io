@@ -143,6 +143,15 @@ body {
   letter-spacing: -0.011em;
 }
 
+:root[data-site='blog'] body {
+  /* Tinos has no intermediate weight between regular and bold. */
+  -webkit-text-stroke: 0.18px currentColor;
+}
+
+:root[data-site='blog'] code {
+  -webkit-text-stroke-width: 0;
+}
+
 ::selection {
   background: var(--selection);
 }
