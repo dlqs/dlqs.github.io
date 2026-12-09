@@ -8,9 +8,9 @@ draft: false
 Earlier this year there was some Twitter discourse about _introspection_.
 
 <figure>
-  <img src="/images/introspection1.png" alt="Tweet" width="444" height="594" loading="lazy" />
+  <img src="/images/introspection1.png" alt="Tweet" width="533" height="165" loading="lazy" />
   <figcaption>
-    <a>https://x.com/pmarca/status/2035190797218587116</a>
+    <a href="https://x.com/pmarca/status/2035190797218587116">https://x.com/pmarca/status/2035190797218587116</a>
   </figcaption>
 </figure>
 
