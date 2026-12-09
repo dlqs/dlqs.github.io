@@ -1,0 +1,24 @@
+---
+title: "Thinking about thinking"
+pubDate: 2026-12-10
+description: ''
+draft: false
+---
+
+Earlier this year there was some Twitter discourse about _introspection_.
+
+<figure>
+  <img src="/images/introspection1.png" alt="Tweet" width="444" height="594" loading="lazy" />
+  <figcaption>
+    https://x.com/pmarca/status/2035190797218587116?lang=en
+  </figcaption>
+</figure>
+
+
+I find myself returning to these opinions every now and then. Keeping a journal is an exercise in deliberate introspection. It is the process of going back through your day, thinking about what happened, why it happened, and writing about it. So as a person who does this a lot - my 2026 journal stands at 65K words, the length of a short novel - I can certainly see how it can paralyze action.
+
+Perhaps one reason that this happens is because quality of thought = thinking power x thinking time. I don't have much thinking power, so to keep quality constant, I need a lot of thinking time. But thinking time isn't free; it comes at the cost of doing things.
+
+I don't doubt the general utility of high quality, detailed thought. But it should be employed selectively and judiciously. On the other hand, if I introspected every single thing that I ever did, I'd never be able to do anything at all, or, the things that I do would be riddled with nuances or hedges.
+
+That doesn't sound like a life I want to live. Sometimes we should just do things.
