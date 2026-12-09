@@ -29,7 +29,7 @@ Earlier this year I came across some Twitter discourse about _introspection_.
 </figure>
 
 
-I generally pay a lot of attention to discussions involving meta thought processes. So when I saw this comment about introspection, I couldn't stop thinking about it. 
+I generally pay a lot of attention to discussions involving meta thought processes. So when I saw this, I couldn't stop thinking about it. 
 
 I journal nearly every day. Keeping a journal is an exercise in deliberate introspection. It is the process of going back through your day, thinking about what happened, why it happened, and writing about it. So as a person who does this a lot - my 2026 journal stands at 65K words, the length of a short novel - I can certainly see how it can paralyze action.
 
