@@ -10,7 +10,7 @@ Earlier this year there was some Twitter discourse about _introspection_.
 <figure>
   <img src="/images/introspection1.png" alt="Tweet" width="444" height="594" loading="lazy" />
   <figcaption>
-    https://x.com/pmarca/status/2035190797218587116?lang=en
+    <a>https://x.com/pmarca/status/2035190797218587116</a>
   </figcaption>
 </figure>
 
