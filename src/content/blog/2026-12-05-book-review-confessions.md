@@ -54,7 +54,7 @@ Eventually he _does_ get engaged, but his fiancee is too young to marry - she's 
 
 <figure class="quote">
   <blockquote>
-    <p>I was to get the girl I had proposed to only at the end of two years. As I was not a lover of marriage but a slace of lust, I procured another woman, not of course as wife.</p>
+    <p>I was to get the girl I had proposed to only at the end of two years. As I was not a lover of marriage but a slave of lust, I procured another woman, not of course as wife.</p>
   </blockquote>
   <figcaption>Book VI xv(25)</figcaption>
 </figure>
