@@ -8,23 +8,23 @@ draft: false
 Earlier this year I came across some Twitter discourse about _introspection_.
 
 <figure>
-  <img src="/images/introspection1.png" alt="Tweet" width="533" height="165" loading="lazy" />
-  <figcaption>
-    <a href="https://x.com/pmarca/status/2035190797218587116" target="_blank" rel="noopener noreferrer">https://x.com/pmarca/status/2035190797218587116</a>
-  </figcaption>
-</figure>
-
-<figure>
-  <img src="/images/introspection2.png" alt="Tweet" width="533" height="165" loading="lazy" />
+  <img src="/images/introspection3.png" alt="Tweet" width="533" height="165" loading="lazy" />
   <figcaption>
     <a href="https://x.com/davidsenra/status/2033297822691516853" target="_blank" rel="noopener noreferrer">https://x.com/davidsenra/status/2033297822691516853</a>
   </figcaption>
 </figure>
 
 <figure>
-  <img src="/images/introspection3.png" alt="Tweet" width="533" height="165" loading="lazy" />
+  <img src="/images/introspection2.png" alt="Tweet" width="533" height="165" loading="lazy" />
   <figcaption>
     <a href="https://x.com/paulg/status/2033325476077338851" target="_blank" rel="noopener noreferrer">https://x.com/paulg/status/2033325476077338851</a>
+  </figcaption>
+</figure>
+
+<figure>
+  <img src="/images/introspection1.png" alt="Tweet" width="533" height="165" loading="lazy" />
+  <figcaption>
+    <a href="https://x.com/pmarca/status/2035190797218587116" target="_blank" rel="noopener noreferrer">https://x.com/pmarca/status/2035190797218587116</a>
   </figcaption>
 </figure>
 
