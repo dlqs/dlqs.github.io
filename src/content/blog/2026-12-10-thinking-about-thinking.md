@@ -15,7 +15,7 @@ Earlier this year there was some Twitter discourse about _introspection_.
 </figure>
 
 
-I find myself returning to these opinions every now and then. Keeping a journal is an exercise in deliberate introspection. It is the process of going back through your day, thinking about what happened, why it happened, and writing about it. So as a person who does this a lot - my 2026 journal stands at 65K words, the length of a short novel - I can certainly see how it can paralyze action.
+I find myself returning to this particular opinion every now and then. Keeping a journal is an exercise in deliberate introspection. It is the process of going back through your day, thinking about what happened, why it happened, and writing about it. So as a person who does this a lot - my 2026 journal stands at 65K words, the length of a short novel - I can certainly see how it can paralyze action.
 
 Perhaps one reason that this happens is because quality of thought = thinking power x thinking time. I don't have much thinking power, so to keep quality constant, I need a lot of thinking time. But thinking time isn't free; it comes at the cost of doing things.
 
