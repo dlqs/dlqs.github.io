@@ -60,6 +60,7 @@
  * ------------------------------------------------------------------ */
 :root {
   /* Type */
+  --text-size: 1rem;
   --font-text: 'Allo', ui-sans-serif, system-ui, -apple-system,
     'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
   --font-mono: ui-monospace, 'SF Mono', 'JetBrains Mono', 'Fira Code',
@@ -88,6 +89,7 @@
 }
 
 :root[data-site='blog'] {
+  --text-size: 1.3rem;
   --font-text: 'Tinos', 'Times New Roman', serif;
 }
 
@@ -139,7 +141,7 @@ body {
   margin: 0;
   background-color: var(--bg);
   color: var(--fg);
-  font-size: 1rem;
+  font-size: var(--text-size);
   letter-spacing: -0.011em;
 }
 
@@ -214,7 +216,7 @@ pre {
   padding: 1rem 1.15rem;
   border-radius: 10px;
   overflow-x: auto;
-  font-size: 0.86rem;
+  font-size: calc(var(--text-size) * 0.86);
   line-height: 1.55;
   border: 1px solid var(--border);
 }
