@@ -64,6 +64,12 @@
   --measure: 45rem;
 }
 
+@media (max-width: 40rem) {
+  :root[data-site='blog'] {
+    --text-size: 1.0625rem;
+  }
+}
+
 :root[data-theme='dark'] {
   --bg: #0b0b0c;
   --fg: #ededed;
