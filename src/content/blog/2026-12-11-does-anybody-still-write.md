@@ -5,7 +5,7 @@ description: ''
 draft: false
 ---
 
-These days, few people read, but even fewer people write. Given that writing is thinking, that seems worrying!
+These days, few people read, but even fewer people write. Given that [writing is thinking](https://www.goodreads.com/quotes/11255502-if-you-re-thinking-without-writing-you-only-think-you-re-thinking), that seems worrying!
 
 On first glance it seems like modern online activities, namely short form reading (Twitter), images (Instagram), short form video content (TikTok), have displaced our consumption functions like long form reading. But it's worse. Insidiously, they've have crept into our production - mainly writing - too. 
 
