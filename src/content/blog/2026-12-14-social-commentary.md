@@ -7,7 +7,7 @@ draft: false
 
 Contemporary social trends, while generating high volumes of discourse, are notoriously tricky to write about. The discourse itself usually starts off as nuanced, but as public attention grows, it gradually coalesces around two opposing poles, with subsequent mainstream commentary bimodally distributed around the ends.
 
-Mainstream commentary is easy to spot because commenters often resort to the same set of keywords. This is partly because most commenters aren't particularly imaginative; they're merely repackaging - in many cases regurgitating - existing viewpoints without independent thought. More importantly, much of the commentary exists primarily to virtue signal. In order to spot each other, they _have_ to use the same keywords.
+You can easily tell when the discourse enters its mainstream phase: commenters begin to converge on the same set of keywords. This is partly because most commenters aren't particularly imaginative; they're merely repackaging - in many cases regurgitating - existing viewpoints without independent thought. More importantly, much of the commentary exists primarily to virtue signal. In order to spot each other, they _have_ to use the same keywords.
 
 (Pause here for a second to think about the latest social trends and their "keywords" - I'm sure you can think of at least a few. Once you start seeing them, you can't stop.)
 
