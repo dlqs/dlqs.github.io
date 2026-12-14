@@ -9,7 +9,7 @@ Contemporary social trends, while generating high volumes of discourse, are noto
 
 You can easily tell when the discourse enters its mainstream phase: commenters begin to converge on the same set of keywords. This is partly because most commenters aren't particularly imaginative; they're merely repackaging - in many cases regurgitating - existing viewpoints without independent thought. More importantly, much of the commentary exists primarily to virtue signal. In order to spot each other, they _have_ to use the same keywords.
 
-(Pause here for a second to think about the latest social trends and their "keywords" - I'm sure you can think of at least a few. Once you start seeing them, you can't stop.)
+(Pause here for a second to think about the latest social trends and their "keywords" - I'm sure you can think of at least a few. Once you start noticing them, it's hard not to.)
 
 So for me a sign of a skilled writer is one who's able to write convincingly about trends without inheriting the vocabulary and assumptions of the surrounding discourse.
 
