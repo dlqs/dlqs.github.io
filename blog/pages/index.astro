@@ -12,10 +12,14 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft))
     <h1>Blog</h1>
     <p>Donald Lee</p>
   </section>
-  <section class="block rise" style="--rise-delay: 80ms" aria-label="Posts">
+  <section class="block rise" style="--rise-delay: 80ms" aria-label="Posts" data-blog-index>
     {posts.length ? <WritingList posts={posts} basePath="" showFullDate /> : <p class="empty">No posts yet.</p>}
   </section>
 </BaseLayout>
+
+<script>
+  import '../analytics';
+</script>
 
 <style>
   .hero h1 {

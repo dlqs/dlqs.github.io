@@ -6,7 +6,7 @@ const isBlog = Astro.site?.hostname === 'blog.dlqs.xyz';
 
 <footer class="footer">
   <div class="links">
-    {!isBlog && <a href="https://github.com/dlqs">GitHub</a>}
+    {isBlog ? <a href="/rss.xml" data-blog-rss>RSS</a> : <a href="https://github.com/dlqs">GitHub</a>}
     <span class="email">{email}</span>
   </div>
   {!isBlog && <p class="credit">

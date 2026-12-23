@@ -27,7 +27,7 @@ const fmt = (d: Date) =>
       </p>
     </header>
 
-    <div class="prose">
+    <div class="prose" data-blog-post={post.collection === 'blog' ? '' : undefined}>
       <slot />
     </div>
 

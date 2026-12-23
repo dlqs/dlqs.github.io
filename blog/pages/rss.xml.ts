@@ -15,31 +15,39 @@ export const GET: APIRoute = async ({ site }) => {
     title: 'Donald Lee’s Blog',
     description: 'Posts by Donald Lee.',
     site: site!,
-    items: posts.map((post) => ({
-      title: post.data.title,
-      description: post.data.description || undefined,
-      pubDate: post.data.pubDate,
-      link: `/${post.id}/`,
-      content: sanitizeHtml(parser.render(post.body ?? ''), {
-        allowedTags: [...sanitizeHtml.defaults.allowedTags, 'img'],
-        transformTags: {
-          a: (tagName, attribs) => ({
-            tagName,
-            attribs: {
-              ...attribs,
-              ...(attribs.href && { href: new URL(attribs.href, new URL(`/${post.id}/`, site)).href }),
-            },
-          }),
-          img: (tagName, attribs) => ({
-            tagName,
-            attribs: {
-              ...attribs,
-              ...(attribs.src && { src: new URL(attribs.src, new URL(`/${post.id}/`, site)).href }),
-            },
-          }),
-        },
-      }),
-    })),
+    items: posts.map((post) => {
+      const canonical = new URL(`/${post.id}/`, site);
+      const feedLink = new URL(canonical);
+      feedLink.searchParams.set('utm_campaign', 'rss');
+
+      return {
+        title: post.data.title,
+        description: post.data.description || undefined,
+        pubDate: post.data.pubDate,
+        link: feedLink.href,
+        // Keep existing readers from treating posts as new when their links gain a campaign tag.
+        customData: `<guid isPermaLink="true">${canonical.href.replaceAll('&', '&amp;')}</guid>`,
+        content: sanitizeHtml(parser.render(post.body ?? ''), {
+          allowedTags: [...sanitizeHtml.defaults.allowedTags, 'img'],
+          transformTags: {
+            a: (tagName, attribs) => ({
+              tagName,
+              attribs: {
+                ...attribs,
+                ...(attribs.href && { href: new URL(attribs.href, canonical).href }),
+              },
+            }),
+            img: (tagName, attribs) => ({
+              tagName,
+              attribs: {
+                ...attribs,
+                ...(attribs.src && { src: new URL(attribs.src, canonical).href }),
+              },
+            }),
+          },
+        }),
+      };
+    }),
     customData: '<language>en</language>',
   });
 };

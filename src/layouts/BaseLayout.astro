@@ -73,16 +73,11 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       });
     </script>
 
-    <!-- GoatCounter analytics. count.js auto-counts the initial pageview; for
-         Astro View Transitions we count each client-side navigation via
-         astro:after-swap (fires on nav, not initial load) - so no under- or
-         double-counting. -->
-    <script is:inline data-goatcounter="https://dlqs.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-    <script is:inline>
-      document.addEventListener('astro:after-swap', () => {
-        window.goatcounter?.count?.({ path: location.pathname + location.search });
-      });
-    </script>
+    {isBlog ? (
+      <script is:inline data-goatcounter="https://blog-dlqs.goatcounter.com/count" data-goatcounter-settings='{"no_onload":true}' async src="https://gc.zgo.at/count.js"></script>
+    ) : (
+      <script is:inline data-goatcounter="https://dlqs.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+    )}
 
     <ClientRouter />
   </head>
@@ -108,6 +103,14 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 
       <Footer />
     </div>
+
+    {!isBlog && (
+      <script is:inline>
+        document.addEventListener('astro:after-swap', () => {
+          window.goatcounter?.count?.({ path: location.pathname + location.search });
+        });
+      </script>
+    )}
 
     <style>
       .topbar {
