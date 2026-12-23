@@ -5,7 +5,7 @@ description: 'Ode to Japan'
 draft: false
 ---
 
-I'm taking a shit in a toilet, in a cafe, in Tokyo. Of course it's extremely clean, like every other toilet in Japan. This would be S tier in any other country, but here, it's just normal. In my head, I'm profusely apologizing to the cafe for having to drop such a nasty dump in their clean ass toilet.
+I'm sitting in a bathroom, in a cafe, in Tokyo. Of course it's extremely clean, like every other bathroom in Japan. This would be S tier in any other country, but here, it's just normal. In my head, I'm profusely apologizing to the cafe for having to do such a nasty thing to their pristine bathroom.
 
 There are a bunch of posters on the wall, all in Japanese. There's no English. I don't think they even thought about it, but I don't blame them. One poster seems to be an ad for the cafe itself, as a corporate event space: you can host your Christmas party here for... 20K JPY? I don't read any Japanese so I'm just guessing here based on my bum Chinese. But 20K (USD 120) seems almost too cheap? 
 
